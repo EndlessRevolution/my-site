@@ -60,12 +60,12 @@ function reveal() {
 }
 
 target.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') jump(); });
-const routeKey = 'magic:vk-route';
+const routeKey = 'magic:yandex-route';
 target.addEventListener('click', () => {
   if (step < 8) return jump();
   try { sessionStorage.setItem(routeKey, JSON.stringify(path)); }
   catch { showError('Для входа разреши временное хранилище вкладки.'); return; }
-  location.assign('/auth/vk');
+  location.assign('/auth/yandex');
 });
 window.addEventListener('resize', () => { if (!target.hidden) place(); });
 restart();
