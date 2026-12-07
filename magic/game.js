@@ -25,8 +25,10 @@ function restart() {
 
 function coordinates([x, y]) {
   const w = field.clientWidth, h = field.clientHeight;
-  const dx = parseFloat(getComputedStyle(target).width), dy = parseFloat(getComputedStyle(target).height);
-  return [dx / 2 + x * (w - dx), dy / 2 + y * (h - dy)];
+  const dx = target.offsetWidth, dy = target.offsetHeight;
+  const horizontal = Math.min(w * .9, Math.max(0, w - dx - 32));
+  const vertical = Math.min(h * .88, Math.max(0, h - dy - 32));
+  return [w / 2 + (x - .5) * horizontal, h / 2 + (y - .5) * vertical];
 }
 
 function place() {
@@ -68,6 +70,7 @@ target.addEventListener('click', () => {
 window.addEventListener('resize', () => { if (!target.hidden) place(); });
 restart();
 const mode = document.body.dataset.return;
+if (mode === 'retry' && document.body.dataset.error) showError(document.body.dataset.error);
 let saved;
 try {
   saved = JSON.parse(sessionStorage.getItem(routeKey));
