@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Догони меня</title>
+  <link rel="stylesheet" href="game.css">
+  <script defer src="game.js"></script>
+</head>
+<body data-return="{{ 'success' if reveal else 'retry' if messages else 'start' }}">
+  <main>
+    <div id="field">
+      <svg id="sky" aria-hidden="true" preserveAspectRatio="none"></svg>
+      <button id="target" type="button">Войти через VK ID</button>
+    </div>
+  </main>
+</body>
+</html>

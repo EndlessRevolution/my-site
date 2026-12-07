@@ -1,0 +1,123 @@
+body {
+  background-color: #faf7ef;
+  color: #263d36;
+  line-height: 1.6;
+}
+
+.welcome,
+.about_me,
+.interests,
+.my_projects,
+.contacts {
+  width: min(780px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+.about_me,
+.interests,
+.my_projects,
+.contacts {
+  border-top: 1px solid #d6d8d4;
+}
+
+.welcome {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.welcome_photo {
+  display: block;
+  width: min(215px, 100%);
+  height: auto;
+  border-radius: 20px;
+}
+
+.about_me {
+  overflow-wrap: anywhere;
+}
+
+.about_me > h2,
+.contacts > h2 {
+  margin-bottom: 24px;
+}
+
+.about_me p {
+  margin-bottom: 0;
+}
+
+.interests {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.interests > h2 {
+  flex-basis: 100%;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.my_projects {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 16px;
+}
+
+.my_projects > h2 {
+  grid-column: 1 / -1;
+  text-align: center;
+  margin: 0 0 8px;
+}
+
+.my_projects .card {
+  background-color: #fffdf8;
+  border-radius: 16px;
+  overflow-wrap: anywhere;
+}
+
+.my_projects .card-title a {
+  color: #205b49;
+  text-decoration: none;
+}
+
+.my_projects .card-title a:hover,
+.my_projects .card-title a:focus-visible {
+  color: #123d2f;
+  text-decoration: none;
+}
+
+.contacts {
+  text-align: center;
+}
+
+.contacts .btn {
+  --bs-btn-color: #153748;
+  --bs-btn-bg: #9cbcf7;
+  --bs-btn-hover-color: #153748;
+  --bs-btn-hover-bg: #88a9eb;
+  --bs-btn-active-color: #153748;
+  --bs-btn-active-bg: #7799df;
+  text-decoration: none;
+}
+
+.contacts a:focus-visible,
+.my_projects .card-title a:focus-visible {
+  outline: 2px solid #8ed8fa;
+  outline-offset: 3px;
+}
+
+@media (max-width: 767px) {
+  .welcome {
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+  }
+
+  .my_projects {
+    grid-template-columns: 1fr;
+  }
+}

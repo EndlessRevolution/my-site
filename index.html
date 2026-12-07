@@ -1,0 +1,107 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.8/dist/minty/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <title>My page</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js"
+      integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- раздел 1 приветствие -->
+    <div class="welcome">
+      <img
+        class="welcome_photo"
+        src="img/photo.jpg"
+        alt="My photo"
+        width="235"
+        height="301"
+      />
+      <div class="welcome_text">
+        <h1>Hello, my name is Sonya!</h1>
+        <p>This is my personal page</p>
+        <a class="btn btn-outline-primary" href="magic/">Открыть ✦</a>
+      </div>
+    </div>
+
+    <!-- раздел 2 биография -->
+    <div class="about_me">
+      <h2>About me</h2>
+      <p>
+        I was born in Izhevsk. I have graduated from school with a gold medal,
+        passed final exams, and enrolled in the Faculty of Mathematics and
+        Mechanics at SPBU. I am currently a second-year student in the Software
+        Engineering program.
+      </p>
+    </div>
+
+    <!-- раздел 3 интересы-->
+
+    <div class="interests">
+      <h2>My interests</h2>
+      <button type="button" class="btn btn-primary disabled">
+        System programming
+      </button>
+      <button type="button" class="btn btn-primary disabled">
+        Computer architecture
+      </button>
+      <button type="button" class="btn btn-primary disabled">Music</button>
+      <button type="button" class="btn btn-primary disabled">Reading</button>
+      <button type="button" class="btn btn-primary disabled">
+        Mathematics
+      </button>
+    </div>
+
+    <!-- раздел 4 проекты -->
+
+    <div class="my_projects">
+      <h2>My projects</h2>
+      <div class="card border-primary">
+        <div class="card-body">
+          <h3 class="card-title h5">
+            <a
+              href="https://github.com/EndlessRevolution/virtual-MMC-driver"
+              target="_blank"
+              >Virtual MMC for Linux</a
+            >
+          </h3>
+          <p class="card-text">
+            The driver is a character device /dev/virtual_mmc_driver that
+            emulates a 1 MB virtual MMC card.
+          </p>
+        </div>
+      </div>
+
+      <div class="card border-primary">
+        <div class="card-body">
+          <h3 class="card-title h5">
+            <a
+              href="https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127597"
+              target="_blank"
+              >GCC bugreport</a
+            >
+          </h3>
+          <p class="card-text">An interesting compiler bug.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- раздел 5 контакты -->
+
+    <div class="contacts">
+      <h2>Contact me</h2>
+      <a class="btn" href="https://vk.ru/aloe_drink" target="_blank">VK</a>
+      <a class="btn" href="https://github.com/EndlessRevolution" target="_blank">GitHub</a>
+      <a class="btn" href="mailto:blank9.page@gmail.com">Gmail</a>
+    </div>
+  </body>
+</html>
