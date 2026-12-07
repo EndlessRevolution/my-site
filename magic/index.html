@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Догони меня</title>
-  <link rel="stylesheet" href="game.css?v=fullscreen">
-  <script defer src="game.js?v=yandex"></script>
+  <link rel="stylesheet" href="game.css?v=home-link">
+  <script defer src="game.js?v=home-link"></script>
 </head>
 <body data-return="{{ 'success' if reveal else 'retry' if messages else 'start' }}" data-error="{{ messages[0] if messages else '' }}">
   <main>
@@ -14,6 +14,7 @@
     <div id="field">
       <svg id="sky" aria-hidden="true" preserveAspectRatio="none"></svg>
       <button id="target" type="button">Войти через Яндекс</button>
+      <a id="home-link" href="../" hidden>← На главную</a>
     </div>
   </main>
 </body>

@@ -1,6 +1,7 @@
 const field = document.querySelector('#field');
 const target = document.querySelector('#target');
 const sky = document.querySelector('#sky');
+const homeLink = document.querySelector('#home-link');
 function showError(message) {
   const error = document.querySelector('#error');
   error.hidden = false;
@@ -54,6 +55,7 @@ function reveal() {
   });
   target.hidden = true;
   field.classList.add('night');
+  homeLink.hidden = false;
   sky.removeAttribute('aria-hidden');
   sky.setAttribute('role', 'img');
   sky.setAttribute('aria-label', 'Созвездие из девяти точек маршрута кнопки');

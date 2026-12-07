@@ -7,6 +7,8 @@ body { margin: 0; background: #e3f2ea; color: #263d36; font: 1rem/1.55 system-ui
 button { color: #263d36; background: #78c2ad; border: 0; border-radius: 2rem; cursor: pointer; font: inherit; }
 #target { position: absolute; top: 50%; left: 50%; width: min(10rem, calc(100% - 2rem)); height: 3rem; padding: 0; transform: translate(-50%, -50%); touch-action: manipulation; }
 button:focus-visible { outline: 3px solid #468bd3; outline-offset: 2px; }
+#home-link { position: absolute; z-index: 1; top: 1rem; left: 1rem; padding: .5rem .85rem; border-radius: 2rem; background: #172638; color: #e3f2ea; text-decoration: none; }
+#home-link:hover, #home-link:focus-visible { text-decoration: underline; }
 #sky { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 #sky line { stroke: #9cbcf7; stroke-width: 2; stroke-dasharray: 1; animation: trace .24s linear backwards; }
 #sky circle { fill: #fff4bb; filter: drop-shadow(0 0 4px #ffe8a0); animation: light .25s backwards; }
